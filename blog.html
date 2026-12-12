@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aroma Andino - Blog</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='14' font-size='14'>☕</text></svg>">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body class="bg-light d-flex flex-column min-vh-100">
+
+  <!-- Barra de Navegación -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+        <i class="bi bi-cup-hot-fill text-danger me-2"></i> Aroma Andino
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Alternar navegación">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link" href="tienda.html">Tienda</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contactos</a></li>
+          <li class="nav-item"><a class="nav-link active fw-semibold" aria-current="page" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="noticias.html">Noticias</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Contenido Principal -->
+  <main class="container my-5 flex-grow-1">
+    <!-- Encabezado -->
+    <section class="text-center mb-5">
+      <h1 class="fw-bold text-uppercase mb-2">Nuestro Blog Cafetero</h1>
+      <p class="lead text-muted fs-6">Artículos, guías de preparación y tendencias sobre la cultura del café peruano.</p>
+    </section>
+
+    <div class="row g-4">
+      <!-- Columna Principal: Últimas Entradas -->
+      <div class="col-12 col-lg-8">
+        <h2 class="fw-bold h4 mb-3">Últimas Entradas</h2>
+
+        <!-- Tarjeta Horizontal 1 -->
+        <article class="card border-0 shadow-sm mb-4 overflow-hidden">
+          <div class="row g-0">
+            <div class="col-12 col-md-5">
+              <img src="img/extraccion.jpg" class="img-fluid h-100 w-100 blog-card-img" alt="Extracción en V60">
+            </div>
+            <div class="col-12 col-md-7">
+              <div class="card-body d-flex flex-column h-100 justify-content-center p-4">
+                <h3 class="card-title fw-bold h5 mb-2">Cómo Dominar la Extracción en V60</h3>
+                <p class="card-text text-muted small mb-2">
+                  Una guía detallada sobre la proporción de agua, molienda ideal y temperatura adecuada para resaltar las notas cítricas.
+                </p>
+                <p class="text-muted small mb-3">
+                  <i class="bi bi-calendar3 me-1"></i> Publicado el 15 de Octubre, 2026
+                </p>
+                <div>
+                  <button class="btn btn-primary btn-sm" type="button" data-bs-toggle="collapse" data-bs-target="#articuloV60" aria-expanded="false" aria-controls="articuloV60">
+                    Leer Artículo Completo
+                  </button>
+                </div>
+                <!-- Collapse Independiente 1 -->
+                <div class="collapse mt-3" id="articuloV60">
+                  <div class="card card-body bg-light border-0 small text-muted">
+                    Usa un ratio de 1:15 (15g de café por 225ml de agua a 92 °C). Realiza una preinfusión de 30 segundos con 45ml de agua para liberar el CO2 y completa el vertido en círculos suaves hasta los 2 minutos con 30 segundos.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Tarjeta Horizontal 2 -->
+        <article class="card border-0 shadow-sm mb-4 overflow-hidden">
+          <div class="row g-0">
+            <div class="col-12 col-md-5">
+              <img src="img/tueste.jpg" class="img-fluid h-100 w-100 blog-card-img" alt="Tipos de tueste de café">
+            </div>
+            <div class="col-12 col-md-7">
+              <div class="card-body d-flex flex-column h-100 justify-content-center p-4">
+                <h3 class="card-title fw-bold h5 mb-2">Tueste Claro, Medio u Oscuro: ¿Cuál Elegir?</h3>
+                <p class="card-text text-muted small mb-2">
+                  Aprende a diferenciar el perfil organoléptico de cada nivel de tueste y cómo afecta el sabor final en taza.
+                </p>
+                <p class="text-muted small mb-3">
+                  <i class="bi bi-calendar3 me-1"></i> Publicado el 1 de Noviembre, 2026
+                </p>
+                <div>
+                  <button class="btn btn-outline-primary btn-sm" type="button" data-bs-toggle="collapse" data-bs-target="#articuloTueste" aria-expanded="false" aria-controls="articuloTueste">
+                    Leer Artículo Completo
+                  </button>
+                </div>
+                <!-- Collapse Independiente 2 -->
+                <div class="collapse mt-3" id="articuloTueste">
+                  <div class="card card-body bg-light border-0 small text-muted">
+                    El tueste claro conserva la acidez floral y frutal original del grano; el tueste medio equilibra dulzor y cuerpo; mientras que el tueste oscuro aporta notas intensas a cacao amargo y especias ideales para espresso.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Barra Lateral (Sidebar) -->
+      <aside class="col-12 col-lg-4">
+        <!-- Bloque 1: Temas Frecuentes -->
+        <div class="card border-0 shadow-sm p-4 mb-4">
+          <h3 class="fw-bold h6 border-bottom pb-2 mb-3">Temas Frecuentes</h3>
+          <div class="d-grid gap-2">
+            <a href="tienda.html" class="btn btn-outline-secondary btn-sm text-start">
+              <i class="bi bi-cup-hot me-2"></i> Métodos Filtrados (14 artículos)
+            </a>
+            <a href="nosotros.html" class="btn btn-outline-secondary btn-sm text-start">
+              <i class="bi bi-geo-alt me-2"></i> Orígenes del Perú (8 artículos)
+            </a>
+            <a href="contacto.html" class="btn btn-outline-secondary btn-sm text-start">
+              <i class="bi bi-house-heart me-2"></i> Barismo en Casa (21 artículos)
+            </a>
+          </div>
+        </div>
+
+        <!-- Bloque 2: Sobre Nuestra Pasión -->
+        <div class="card border-0 shadow-sm p-4">
+          <h3 class="fw-bold h6 mb-2">
+            <i class="bi bi-people text-primary me-2"></i> Sobre Nuestra Pasión
+          </h3>
+          <p class="text-muted small mb-0">
+            Somos un equipo de baristas y catadores dedicados a difundir la riqueza del café de altura y el trabajo de los caficultores peruanos.
+          </p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3 mt-auto">
+    <div class="container">
+      <small class="text-secondary">Café Aroma Andino — Pasión por el buen café.</small>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

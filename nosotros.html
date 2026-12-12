@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aroma Andino - Nosotros</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='14' font-size='14'>☕</text></svg>">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body class="bg-light d-flex flex-column min-vh-100" data-bs-spy="scroll" data-bs-target="#list-nosotros" data-bs-offset="110" tabindex="0">
+
+  <!-- Barra de Navegación -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+        <i class="bi bi-cup-hot-fill text-danger me-2"></i> Aroma Andino
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Alternar navegación">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link active fw-semibold" aria-current="page" href="nosotros.html">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link" href="tienda.html">Tienda</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contactos</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="noticias.html">Noticias</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Contenido Principal -->
+  <main class="container my-5 flex-grow-1">
+    <!-- Encabezado -->
+    <section class="text-center mb-5">
+      <h1 class="fw-bold text-uppercase mb-2">Sobre Nosotros</h1>
+      <p class="lead text-muted fs-6 mb-0">Conectamos productores locales de café con una experiencia cálida en nuestra cafetería.</p>
+    </section>
+
+    <div class="row g-4 align-items-start">
+      <!-- Barra Lateral Izquierda: ScrollSpy + Collapse -->
+      <aside class="col-12 col-lg-3 sticky-lg-top" style="top: 84px;">
+        <div id="list-nosotros" class="list-group shadow-sm mb-3 small">
+          <a class="list-group-item list-group-item-action active" href="#seccion-historia">
+            <i class="bi bi-book me-2"></i> Historia
+          </a>
+          <a class="list-group-item list-group-item-action" href="#seccion-pilares">
+            <i class="bi bi-lightbulb me-2"></i> Pilares
+          </a>
+          <a class="list-group-item list-group-item-action" href="#seccion-equipo">
+            <i class="bi bi-people me-2"></i> Equipo
+          </a>
+        </div>
+
+        <button class="btn btn-primary btn-sm w-100 shadow-sm" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTrazabilidad" aria-expanded="false" aria-controls="collapseTrazabilidad">
+          <i class="bi bi-chevron-down me-1"></i> Trazabilidad del Grano (Collapse)
+        </button>
+
+        <div class="collapse mt-2" id="collapseTrazabilidad">
+          <div class="card card-body border-0 shadow-sm small text-muted">
+            Cada lote se registra desde la cosecha en finca (Cusco, Cajamarca y Villa Rica) hasta el tueste semanal y empaque con fecha de lote.
+          </div>
+        </div>
+      </aside>
+
+      <!-- Columna Derecha: Historia, Pilares y Equipo -->
+      <div class="col-12 col-lg-9">
+        <!-- Nuestra Historia -->
+        <section id="seccion-historia" class="card border-0 shadow-sm p-4 mb-4">
+          <div class="row g-4 align-items-center">
+            <div class="col-12 col-md-6">
+              <img src="img/histotoria png.webp" class="img-fluid rounded w-100 historia-img" alt="Cultivo y preparación de café">
+            </div>
+            <div class="col-12 col-md-6">
+              <h2 class="fw-bold h4 mb-3">Nuestra Historia</h2>
+              <p class="text-muted small">
+                Nacimos con el propósito de valorar el trabajo de las familias caficultoras y servir cada taza respetando el origen del grano.
+              </p>
+              <p class="fst-italic text-secondary small mb-0">
+                "Un buen café no solo despierta los sentidos, también reúne a las personas."
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Nuestros Pilares -->
+        <section id="seccion-pilares" class="card border-0 shadow-sm p-4 mb-4">
+          <h2 class="text-center fw-bold h4 mb-4">Nuestros Pilares</h2>
+          <div class="row g-3">
+            <div class="col-12 col-md-4">
+              <div class="border rounded bg-white h-100 text-center p-3">
+                <div class="mb-2"><i class="bi bi-check-circle-fill text-success fs-3"></i></div>
+                <h3 class="fw-bold fs-6">Calidad Constante</h3>
+                <p class="text-muted small mb-0">Control cuidadoso en el tueste, molienda y preparación.</p>
+              </div>
+            </div>
+            <div class="col-12 col-md-4">
+              <div class="border rounded bg-white h-100 text-center p-3">
+                <div class="mb-2"><i class="bi bi-people-fill text-primary fs-3"></i></div>
+                <h3 class="fw-bold fs-6">Comercio Justo</h3>
+                <p class="text-muted small mb-0">Relaciones directas y transparentes con agricultores.</p>
+              </div>
+            </div>
+            <div class="col-12 col-md-4">
+              <div class="border rounded bg-white h-100 text-center p-3">
+                <div class="mb-2"><i class="bi bi-heart-fill text-danger fs-3"></i></div>
+                <h3 class="fw-bold fs-6">Atención Cercana</h3>
+                <p class="text-muted small mb-0">Un espacio tranquilo para trabajar, conversar o descansar.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Nuestro Equipo -->
+        <section id="seccion-equipo" class="card border-0 shadow-sm p-4">
+          <h2 class="text-center fw-bold h4 mb-4">Nuestro Equipo</h2>
+          <div class="row g-4">
+            <div class="col-12 col-md-6">
+              <div class="border rounded bg-white h-100 text-center p-4">
+                <img src="img/equipo png.jpg" class="rounded-circle mx-auto mb-3 img-fluid equipo-img border border-2 border-success" alt="Sofía Mendoza">
+                <h3 class="fw-bold fs-6 mb-1">Sofía Mendoza</h3>
+                <p class="text-muted small mb-0">Especialista en barismo y métodos de extracción</p>
+              </div>
+            </div>
+            <div class="col-12 col-md-6">
+              <div class="border rounded bg-white h-100 text-center p-4">
+                <img src="img/equipo 2 png.jpg" class="rounded-circle mx-auto mb-3 img-fluid equipo-img border border-2 border-primary" alt="Diego Quispe">
+                <h3 class="fw-bold fs-6 mb-1">Diego Quispe</h3>
+                <p class="text-muted small mb-0">Tostador y catador de cafés de origen</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3 mt-auto">
+    <div class="container">
+      <small class="text-secondary">Café Aroma Andino — Pasión por el buen café.</small>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

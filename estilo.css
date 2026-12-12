@@ -1,0 +1,50 @@
+/* Estilos compartidos para Café Aroma Andino */
+html, body {
+  overflow-x: hidden;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Imágenes del Carousel en index.html */
+.banner-img {
+  height: 360px;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Imágenes de tarjetas de productos en index.html y tienda.html */
+.card-producto-img {
+  height: 220px;
+  object-fit: cover;
+}
+
+/* Imagen de Nuestra Historia en nosotros.html */
+.historia-img {
+  height: 240px;
+  object-fit: cover;
+}
+
+/* Fotos circulares del equipo en nosotros.html */
+.equipo-img {
+  width: 130px;
+  height: 130px;
+  object-fit: cover;
+}
+
+/* Imagen del local en contacto.html */
+.contacto-img {
+  height: 190px;
+  object-fit: cover;
+}
+
+/* Imágenes de tarjetas horizontales en blog.html */
+.blog-card-img {
+  min-height: 210px;
+  object-fit: cover;
+}
+
+/* Ajuste responsivo para móviles */
+@media (max-width: 768px) {
+  .banner-img {
+    height: 220px;
+  }
+}
